@@ -1,6 +1,6 @@
 {
   "name": "@ataraxydevelopers/subscription-spend-auditor",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "private": true,
   "type": "module",
   "description": "Review unused seats and upcoming renewals before more money is committed.",
